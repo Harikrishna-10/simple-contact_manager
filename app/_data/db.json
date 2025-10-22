@@ -1,0 +1,54 @@
+{
+  "contacts": [
+    {
+      "id": "1",
+      "name": "John Doe",
+      "email": "john@test.com",
+      "userId": "101"
+    },
+    {
+      "name": "Jane Smith",
+      "email": "jane@test.com",
+      "userId": "102",
+      "id": "2"
+    },
+    {
+      "id": "3",
+      "name": "Alice Johnson",
+      "email": "alice@test.com",
+      "userId": "103"
+    },
+    {
+      "id": "cafe",
+      "name": "test",
+      "email": "harikrishna9630@gmail.com",
+      "userId": "1"
+    },
+    {
+      "name": "rohit",
+      "email": "rohit@gmail.com",
+      "userId": "1",
+      "id": "4273"
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "name": "johndoe",
+      "email": "user1@gmail.com",
+      "password": "123456"
+    },
+    {
+      "id": "102",
+      "name": "johny",
+      "email": "user2@gmail.com",
+      "password": "1234567"
+    },
+    {
+      "id": "103",
+      "name": "jo",
+      "email": "user3@gmail.com",
+      "password": "12345678"
+    }
+  ]
+}
